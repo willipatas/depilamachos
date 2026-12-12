@@ -13,16 +13,8 @@
       <image:title>Beneficios de la depilación masculina con cera — DepilaMachos Bogotá</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://depilamachos.com.co/assets/img/ciclista-piernas-depiladas-1024.webp</image:loc>
-      <image:title>Depilación masculina para ciclistas y deportistas en Bogotá</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://depilamachos.com.co/assets/img/estudio-privado-depilamachos-marsella.webp</image:loc>
       <image:title>Estudio privado de depilación masculina en Marsella, Bogotá</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://depilamachos.com.co/assets/img/estudio-masajes-marsella-bogota.webp</image:loc>
-      <image:title>Masajes relajantes y depilación masculina en Marsella, Bogotá</image:title>
     </image:image>
   </url>
   <url>
@@ -31,10 +23,6 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/"/>
-    <image:image>
-      <image:loc>https://depilamachos.com.co/assets/img/estudio-privado-depilamachos-marsella.webp</image:loc>
-      <image:title>Private men's waxing and grooming studio in Marsella, Bogotá</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://depilamachos.com.co/lista-de-precios</loc>
@@ -49,6 +37,60 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/lista-de-precios"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/price-list"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/lista-de-precios"/>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/depilacion-ciclistas</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/depilacion-ciclistas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/cyclist-waxing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/depilacion-ciclistas"/>
+    <image:image>
+      <image:loc>https://depilamachos.com.co/assets/img/ciclista-piernas-depiladas-1024.webp</image:loc>
+      <image:title>Depilación masculina para ciclistas en Bogotá — piernas y zona badana</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/en/cyclist-waxing</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/depilacion-ciclistas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/cyclist-waxing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/depilacion-ciclistas"/>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/depilacion-intima-masculina</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/depilacion-intima-masculina"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/male-intimate-waxing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/depilacion-intima-masculina"/>
+    <image:image>
+      <image:loc>https://depilamachos.com.co/assets/img/depilacion-intima-masculina-cera.webp</image:loc>
+      <image:title>Depilación íntima masculina en Bogotá realizada por hombres</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/en/male-intimate-waxing</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/depilacion-intima-masculina"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/male-intimate-waxing"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/depilacion-intima-masculina"/>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/masaje-relajante</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/masaje-relajante"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/relaxing-massage"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/masaje-relajante"/>
+    <image:image>
+      <image:loc>https://depilamachos.com.co/assets/img/estudio-masajes-marsella-bogota.webp</image:loc>
+      <image:title>Masaje relajante masculino de 60 minutos con Caléndula y CBD en Marsella, Bogotá</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/en/relaxing-massage</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/masaje-relajante"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/relaxing-massage"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/masaje-relajante"/>
   </url>
   <url>
     <loc>https://depilamachos.com.co/condiciones</loc>
