@@ -106,4 +106,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/terms"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/condiciones"/>
   </url>
+  <url>
+    <loc>https://depilamachos.com.co/guia-depilacion-masculina</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/guia-depilacion-masculina"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/mens-waxing-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/guia-depilacion-masculina"/>
+    <image:image>
+      <image:loc>https://depilamachos.com.co/assets/img/depilacion-pecho-abdomen-hombre.webp</image:loc>
+      <image:title>Guía general de depilación masculina en Bogotá para viajes, playa y bienestar</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/en/mens-waxing-guide</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/guia-depilacion-masculina"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/mens-waxing-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/guia-depilacion-masculina"/>
+  </url>
 </urlset>
