@@ -1,4 +1,4 @@
-# Configuración SEO, rendimiento y seguridad — DepilaMachos
+# Configuración SEO, rendimiento, agentes IA y seguridad — DepilaMachos
 Options -Indexes
 ErrorDocument 404 /404.html
 
@@ -6,16 +6,17 @@ ErrorDocument 404 /404.html
 <IfModule mod_mime.c>
   AddType image/webp .webp
   AddType font/woff2 .woff2
+  AddType text/markdown .md
   AddType application/manifest+json .webmanifest
-  AddCharset UTF-8 .html .css .js .json .xml .webmanifest
+  AddCharset UTF-8 .html .css .js .json .xml .webmanifest .md .txt
 </IfModule>
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Bloquear directorios internos y archivos de desarrollo/repositorio
+  # Bloquear directorios internos y archivos de desarrollo/repositorio (permitiendo .well-known, index.md y en/index.md)
   RewriteRule "^(?:\.git|node_modules|tools|home|Condiciones del servicio)(?:/|$)" - [F,L]
-  RewriteRule "^(?:package(?:-lock)?\.json|tailwind\.config\.js|.*\.py|.*\.md)$" - [F,L]
+  RewriteRule "^(?:package(?:-lock)?\.json|tailwind\.config\.js|.*\.py|README\.md)$" - [F,L]
 
   # Forzar HTTPS
   RewriteCond %{HTTPS} off
@@ -24,6 +25,12 @@ ErrorDocument 404 /404.html
   # Redirigir www a dominio canónico sin www
   RewriteCond %{HTTP_HOST} ^www\.depilamachos\.com\.co$ [NC]
   RewriteRule ^(.*)$ https://depilamachos.com.co/$1 [L,R=301]
+
+  # Servir representación Markdown cuando un agente de IA envía Accept: text/markdown
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^$ /index.md [L]
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^en/?$ /en/index.md [L]
 
   # Evitar duplicados /index y /en/index -> / y /en/
   RewriteCond %{THE_REQUEST} \s/+index(?:\.html)?[\s?] [NC]
@@ -47,10 +54,10 @@ ErrorDocument 404 /404.html
 
 # Compresión Brotli / Gzip para reducir transferencia
 <IfModule mod_brotli.c>
-  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/xml text/css text/javascript application/javascript application/json application/manifest+json application/xml image/svg+xml image/x-icon
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/markdown text/xml text/css text/javascript application/javascript application/json application/manifest+json application/xml image/svg+xml image/x-icon
 </IfModule>
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json application/manifest+json application/xml image/svg+xml image/x-icon
+  AddOutputFilterByType DEFLATE text/html text/plain text/markdown text/xml text/css text/javascript application/javascript application/json application/manifest+json application/xml image/svg+xml image/x-icon
 </IfModule>
 
 # Caché de navegador (Core Web Vitals y visitas recurrentes, compatible con bfcache)
@@ -58,6 +65,7 @@ ErrorDocument 404 /404.html
   ExpiresActive On
   ExpiresDefault "access plus 1 month"
   ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/markdown "access plus 0 seconds"
   ExpiresByType application/xml "access plus 0 seconds"
   ExpiresByType text/xml "access plus 0 seconds"
   ExpiresByType application/json "access plus 0 seconds"
@@ -73,13 +81,17 @@ ErrorDocument 404 /404.html
   ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
 
-# Cabeceras HTTP de caché, indexación y seguridad
+# Cabeceras HTTP de caché, descubrimiento de agentes (RFC 8288 Link), indexación y seguridad
 <IfModule mod_headers.c>
   <FilesMatch "\.(webp|png|jpe?g|ico|svg|woff2|css|js)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
-  <FilesMatch "\.(html|xml)$">
+  <FilesMatch "\.(html|xml|md)$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^index\.html$">
+    Header append Vary "Accept"
+    Header always add Link '</llms.txt>; rel="alternate"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown", </.well-known/mcp/server-card.json>; rel="describedby"; type="application/json"'
   </FilesMatch>
   <FilesMatch "^preciosadmin\.html$">
     Header set X-Robots-Tag "noindex, nofollow"

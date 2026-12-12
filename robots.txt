@@ -1,5 +1,8 @@
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
+Allow: /llms.txt
+Allow: /.well-known/
 Disallow: /preciosadmin
 Disallow: /preciosadmin.html
 Disallow: /en/preciosadmin

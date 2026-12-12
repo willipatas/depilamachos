@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/sep-1649.json",
+  "name": "depilamachos-webmcp",
+  "title": "DepilaMachos Bogotá — Men's Grooming & Waxing",
+  "version": "1.0.0",
+  "description": "Public information, service catalog, and instant COP price calculator for DepilaMachos (men's waxing and relaxing massage studio in Marsella, Bogotá).",
+  "endpoint": "https://depilamachos.com.co/",
+  "transport": "webmcp",
+  "documentation": "https://depilamachos.com.co/llms.txt",
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "calculate_grooming_quote",
+      "description": "Calculate an instant grooming/waxing and massage price quote in Colombian Pesos (COP) and generate a WhatsApp booking link for DepilaMachos Bogotá."
+    },
+    {
+      "name": "get_studio_info",
+      "description": "Get studio hours, location in Marsella Bogotá, payment methods, hygiene policies, and direct WhatsApp contact."
+    }
+  ]
+}
