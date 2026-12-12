@@ -1,0 +1,12 @@
+{
+  "name": "depilamachos-web",
+  "private": true,
+  "description": "Sitio estático DepilaMachos. El CSS se compila con Tailwind CLI.",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i tools/tailwind.input.css -o assets/css/styles.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i tools/tailwind.input.css -o assets/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

@@ -1,6 +1,11 @@
 User-agent: *
 Allow: /
+Disallow: /preciosadmin
 Disallow: /preciosadmin.html
+Disallow: /en/preciosadmin
 Disallow: /en/preciosadmin.html
+Disallow: /tools/
+Disallow: /home/
+Disallow: /Condiciones%20del%20servicio/
 
 Sitemap: https://depilamachos.com.co/sitemap.xml

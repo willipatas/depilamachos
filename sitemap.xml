@@ -1,37 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://depilamachos.com.co/</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/"/>
+    <image:image>
+      <image:loc>https://depilamachos.com.co/assets/img/beneficios-depilacion-masculina-1080.webp</image:loc>
+      <image:title>Beneficios de la depilación masculina con cera — DepilaMachos Bogotá</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://depilamachos.com.co/assets/img/ciclista-piernas-depiladas-1024.webp</image:loc>
+      <image:title>Depilación masculina para ciclistas y deportistas en Bogotá</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://depilamachos.com.co/assets/img/estudio-privado-depilamachos-marsella.webp</image:loc>
+      <image:title>Estudio privado de depilación masculina en Marsella, Bogotá</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://depilamachos.com.co/assets/img/estudio-masajes-marsella-bogota.webp</image:loc>
+      <image:title>Masajes relajantes y depilación masculina en Marsella, Bogotá</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://depilamachos.com.co/en/</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/"/>
+    <image:image>
+      <image:loc>https://depilamachos.com.co/assets/img/estudio-privado-depilamachos-marsella.webp</image:loc>
+      <image:title>Private men's waxing and grooming studio in Marsella, Bogotá</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://depilamachos.com.co/lista-de-precios</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/lista-de-precios"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/price-list"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/lista-de-precios"/>
   </url>
   <url>
     <loc>https://depilamachos.com.co/en/price-list</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/lista-de-precios"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/price-list"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/lista-de-precios"/>
   </url>
   <url>
     <loc>https://depilamachos.com.co/condiciones</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/condiciones"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/condiciones"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/condiciones"/>
   </url>
   <url>
     <loc>https://depilamachos.com.co/en/condiciones</loc>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/condiciones"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/condiciones"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/condiciones"/>
