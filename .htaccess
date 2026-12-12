@@ -30,6 +30,9 @@ ErrorDocument 404 /404.html
   RewriteCond %{THE_REQUEST} \s/+en/index(?:\.html)?[\s?] [NC]
   RewriteRule ^en/index(?:\.html)?$ /en/ [L,R=301]
 
+  # Redirigir URLs antiguas heredadas de versiones previas del sitio
+  RewriteRule ^masaje-relajante/?$ /#servicios [NE,L,R=301]
+
   # Ocultar extensión .html si se escribe directamente (301 canónico)
   RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /([^\ ?]+)\.html
   RewriteRule ^/?(.*)\.html$ /$1 [L,R=301]
