@@ -124,4 +124,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/mens-waxing-guide"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/guia-depilacion-masculina"/>
   </url>
+  <url>
+    <loc>https://depilamachos.com.co/nosotros</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/nosotros"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/nosotros"/>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/en/about</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/nosotros"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/nosotros"/>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/contacto</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/contacto"/>
+  </url>
+  <url>
+    <loc>https://depilamachos.com.co/en/contact</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://depilamachos.com.co/contacto"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://depilamachos.com.co/en/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://depilamachos.com.co/contacto"/>
+  </url>
 </urlset>
