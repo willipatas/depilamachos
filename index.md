@@ -3,7 +3,7 @@
 Estudio exclusivo de depilación corporal masculina y masajes relajantes en el barrio Marsella, Bogotá D.C., realizado por hombres para hombres con más de 5 años de experiencia.
 
 - **Ubicación**: Barrio Marsella, Bogotá D.C., Colombia ([Google Maps](https://maps.app.goo.gl/QwnymczLyd5TftD27))
-- **Horario**: Lunes a sábado, 10:00 AM – 6:00 PM (atención 1 a 1 únicamente con cita previa)
+- **Horario**: Lunes a sábado, 10:00 AM – 6:00 PM (atención 1 a 1 únicamente con cita previa; no hacemos domicilios, trabajamos solo en nuestra ubicación en Marsella)
 - **WhatsApp / Teléfono**: +57 313 893 4136 — [Agendar por WhatsApp](https://wa.me/573138934136)
 - **Pagos**: Efectivo y Bre-B
 

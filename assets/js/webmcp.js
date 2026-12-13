@@ -81,6 +81,8 @@
         location: 'Barrio Marsella, Bogotá D.C., Colombia',
         maps_url: 'https://maps.app.goo.gl/QwnymczLyd5TftD27',
         hours: 'Monday - Saturday, 10:00 AM - 6:00 PM (by appointment only)',
+        home_visits: false,
+        service_mode: 'In-studio only at our private Marsella location by prior appointment (no home visits / no domicilios)',
         phone_whatsapp: '+573138934136',
         payments: ['Efectivo / Cash (COP)', 'Bre-B'],
         calculator_es: 'https://depilamachos.com.co/lista-de-precios',
