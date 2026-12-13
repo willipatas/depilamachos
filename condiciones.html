@@ -33,7 +33,10 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": ["HealthAndBeautyBusiness", "LocalBusiness"],
+   "@type": [
+    "HealthAndBeautyBusiness",
+    "LocalBusiness"
+   ],
    "@id": "https://depilamachos.com.co/#business",
    "name": "DepilaMachos",
    "alternateName": "DepilaMachos Marsella",
@@ -208,17 +211,37 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Depilación íntima masculina (pubis, escroto, perianal)",
+       "name": "Depilación íntima masculina — Pubis",
        "provider": {
         "@id": "https://depilamachos.com.co/#business"
        }
       },
-      "priceCurrency": "COP",
-      "priceSpecification": {
-       "@type": "PriceSpecification",
-       "minPrice": 16000,
-       "priceCurrency": "COP"
-      }
+      "price": 16000,
+      "priceCurrency": "COP"
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Depilación íntima masculina — Escroto",
+       "provider": {
+        "@id": "https://depilamachos.com.co/#business"
+       }
+      },
+      "price": 22000,
+      "priceCurrency": "COP"
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Depilación íntima masculina — Zona perianal / interglútea",
+       "provider": {
+        "@id": "https://depilamachos.com.co/#business"
+       }
+      },
+      "price": 18000,
+      "priceCurrency": "COP"
      },
      {
       "@type": "Offer",
