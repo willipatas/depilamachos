@@ -16,6 +16,8 @@
 - [Depilación para Ciclistas](https://depilamachos.com.co/depilacion-ciclistas): Beneficios en badana, sudoración, cicatrización tras caídas y zonas clave.
 - [Depilación Íntima Masculina](https://depilamachos.com.co/depilacion-intima-masculina): Técnica por zonas alternadas para pubis, escroto y zona perianal.
 - [Masaje Relajante Masculino](https://depilamachos.com.co/masaje-relajante): Sesión antiestrés de 60 minutos con Caléndula y CBD ($80.000 COP).
+- [Sobre Nosotros (Eduard y William)](https://depilamachos.com.co/nosotros): Quiénes somos y experiencia.
+- [Contacto y Reservas](https://depilamachos.com.co/contacto): Horario, ubicación y WhatsApp directo.
 - [Condiciones del Servicio](https://depilamachos.com.co/condiciones): Políticas de reserva, higiene, preparación previa y privacidad.
 
 ## Main Pages (English)
@@ -25,17 +27,29 @@
 - [Waxing for Cyclists](https://depilamachos.com.co/en/cyclist-waxing): Sweat control, chamois comfort, and crash recovery.
 - [Male Intimate Waxing](https://depilamachos.com.co/en/male-intimate-waxing): Manzilian guide (pubic, scrotum, perianal).
 - [Relaxing Massage](https://depilamachos.com.co/en/relaxing-massage): 60-minute full-body Calendula & CBD stress-relief massage ($80.000 COP).
+- [About Us (Eduard & William)](https://depilamachos.com.co/en/about): Meet our team.
+- [Contact & Booking](https://depilamachos.com.co/en/contact): Hours, location, and WhatsApp.
 - [Terms & Hygiene Policies](https://depilamachos.com.co/en/terms): Booking, hygiene, and privacy terms.
 
-## Tarifas Base en Pesos Colombianos (COP)
-- Espalda completa: Cera tibia $46.000 · Máquina eléctrica $23.000 · Prestobarba $33.000
-- Espalda alta / baja: Cera $28.000 / $18.000 · Máquina $14.000 / $9.000 · Prestobarba $20.000 / $13.000
-- Pecho: Cera tibia $24.000 · Máquina eléctrica $12.000 · Prestobarba $17.000
-- Abdomen: Cera tibia $28.000 · Máquina eléctrica $14.000 · Prestobarba $20.000
-- Axilas: $16.000 (cera, máquina o prestobarba)
-- Brazos completos / mitad: Cera $60.000 / $30.000 · Máquina $30.000 / $15.000 · Prestobarba $42.000 / $21.000
-- Piernas completas / media: Cera $68.000 / $34.000 · Máquina $34.000 / $17.000 · Prestobarba $48.000 / $24.000
-- Zona íntima (cera, máquina o prestobarba): Pubis $16.000 · Escroto $22.000 · Perianal / Interglútea $18.000
-- Glúteos: Cera tibia $22.000 · Máquina eléctrica $11.000 · Prestobarba $15.000
-- Manos o pies (c/u): Cera $10.000 · Máquina $5.000 · Prestobarba $10.000
-- Masaje relajante cuerpo completo (60 minutos, Caléndula y CBD): $80.000 COP
+## Tabla Completa de Tarifas Exactas en Pesos Colombianos (COP)
+
+| Zona | Cera tibia | Máquina eléctrica | Prestobarba |
+| :--- | ---: | ---: | ---: |
+| Espalda completa | $46.000 | $23.000 | $33.000 |
+| Espalda (solo alta) | $28.000 | $14.000 | $20.000 |
+| Espalda (solo baja) | $18.000 | $9.000 | $13.000 |
+| Brazos completos | $60.000 | $30.000 | $42.000 |
+| Mitad brazo | $30.000 | $15.000 | $21.000 |
+| Piernas completas | $68.000 | $34.000 | $48.000 |
+| Media pierna | $34.000 | $17.000 | $24.000 |
+| Axilas | $16.000 | $16.000 | $16.000 |
+| Pecho | $24.000 | $12.000 | $17.000 |
+| Abdomen | $28.000 | $14.000 | $20.000 |
+| Pubis (zona íntima) | $16.000 | $16.000 | $16.000 |
+| Escroto (zona íntima) | $22.000 | $22.000 | $22.000 |
+| Zona perianal / interglútea (zona íntima) | $18.000 | $18.000 | $18.000 |
+| Glúteos | $22.000 | $11.000 | $15.000 |
+| Manos | $10.000 | $5.000 | $10.000 |
+| Pies | $10.000 | $5.000 | $10.000 |
+| **Zona íntima completa (Pubis + Escroto + Perianal)** | **$56.000** | **$56.000** | **$56.000** |
+| **Masaje relajante cuerpo completo (60 min, Caléndula y CBD)** | **$80.000 COP** | — | — |
