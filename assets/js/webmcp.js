@@ -78,6 +78,9 @@
       inputSchema: { type: 'object', properties: {} },
       execute: async () => ({
         name: 'DepilaMachos',
+        slogan: 'Por hombres, para hombres / Done by men, for men',
+        specialists: ['Eduard', 'William'],
+        experience: '5+ years',
         location: 'Barrio Marsella, Bogotá D.C., Colombia',
         maps_url: 'https://maps.app.goo.gl/QwnymczLyd5TftD27',
         hours: 'Monday - Saturday, 10:00 AM - 6:00 PM (by appointment only)',

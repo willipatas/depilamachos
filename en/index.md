@@ -2,6 +2,7 @@
 
 Private men's body waxing and relaxing massage studio in Marsella, Bogotá D.C., done by men for men with over 5 years of experience.
 
+- **Specialists**: Personally operated by two men (**Eduard and William**) with over 5 years of experience (*Done by men, for men*).
 - **Location**: Marsella Neighborhood, Bogotá D.C., Colombia ([Google Maps](https://maps.app.goo.gl/QwnymczLyd5TftD27))
 - **Hours**: Monday – Saturday, 10:00 AM – 6:00 PM (1-on-1 by prior appointment only; no home visits, we work strictly at our Marsella location)
 - **WhatsApp / Phone**: +57 313 893 4136 — [Book via WhatsApp](https://wa.me/573138934136)
